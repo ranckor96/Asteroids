@@ -11,3 +11,4 @@ wheels/
 
 # Personal list
 game_state.jsonl
+game_events.jsonl
